@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soy Samuel - Roblox</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to bottom, #4caf50, #a9a9a9);
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+        header {
+            padding: 20px;
+            background: rgba(0,0,0,0.5);
+            font-size: 2.5em;
+        }
+        img {
+            max-width: 250px;
+            border-radius: 15px;
+            margin: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        #visitorNameDisplay {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 4em;
+            color: yellow;
+            background: rgba(0,0,0,0.7);
+            padding: 20px;
+            border-radius: 15px;
+            display: none;
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Bienvenido a mi página, soy Samuel... ¿y tú quién eres?
+    </header>
+    <div class="gallery">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarImage-e2f650.png" alt="Roblox 1">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarImage-7c4350.png" alt="Roblox 2">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarImage-8f2150.png" alt="Roblox 3">
+        <img src="https://tr.rbxcdn.com/30DAY-AvatarImage-6b1230.png" alt="Roblox 4">
+    </div>
+    <div id="visitorNameDisplay"></div>
+    <script>
+        const visitorName = prompt("¿Y tú quién eres?");
+        if(visitorName) {
+            document.getElementById("visitorNameDisplay").textContent = visitorName;
+            document.getElementById("visitorNameDisplay").style.display = "block";
+        }
+    </script>
+</body>
+</html>
